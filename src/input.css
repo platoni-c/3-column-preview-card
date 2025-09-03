@@ -1,0 +1,97 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 60vw;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.sec-1,
+.sec-2,
+.sec-3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 70px 50px;
+}
+
+.sec-1 {
+  background-color: hsl(31, 77%, 52%);
+  color: white;
+}
+.sec-2 {
+  background-color: hsl(184, 100%, 22%);
+  color: white;
+}
+.sec-3 {
+  background-color: hsl(179, 100%, 13%);
+  color: white;
+}
+.sec-1 img,
+.sec-2 img,
+.sec-3 img {
+  margin-bottom: 20px;
+}
+.sec-1 h2,
+.sec-2 h2,
+.sec-3 h2 {
+  margin: 0;
+  margin-bottom: 15px;
+  opacity: 0.9;
+  text-transform: uppercase;
+  font-size: 32px;
+  padding: 8px 0;
+  
+}
+.sec-1 p,
+.sec-2 p,
+.sec-3 p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(255, 251, 251, 0.67);
+  margin-bottom: 20px;
+  padding-bottom: 3rem;
+}
+
+.btn {
+  height: 3rem;
+  width: 9rem;
+  background-color: white;   /* stays white */
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sec-1 .btn {
+  color: hsl(31, 77%, 52%);  /* orange */
+}
+
+.sec-2 .btn {
+  color: hsl(184, 100%, 22%); /* teal */
+}
+
+.sec-3 .btn {
+  color: hsl(179, 100%, 13%); /* dark teal */
+}
+
+.btn:hover {
+  background-color: inherit;
+  border: 2px solid white;
+  color: white;
+  transition: background-color 0.3s ease-out;
+}
